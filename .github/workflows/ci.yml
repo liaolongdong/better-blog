@@ -76,7 +76,7 @@ jobs:
         run: pnpm build
 
       - name: Setup Ruby
-        uses: ruby/setup-ruby@de492cf36cbab201753d720ce4f4e336cd688c94
+        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f
         with:
           ruby-version: '3.1'
           bundler-cache: true
